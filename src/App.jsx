@@ -12,23 +12,23 @@ import Result from "./pages/Result"
 import Contact from "./pages/Contact"
 
 function App() {
-  return (
-    <Router>
+    return (
+        <Router basename="/fitness-zero-km">
 
-      <Navbar />
+            <Navbar />
 
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/services" element={<Services />} />
-        <Route path="/results" element={<Result />} />
-        <Route path="/contact" element={<Contact />} />
-      </Routes>
+            <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/about" element={<About />} />
+                <Route path="/services" element={<Services />} />
+                <Route path="/results" element={<Result />} />
+                <Route path="/contact" element={<Contact />} />
+            </Routes>
 
-      <Footer />
+            <Footer />
 
-    </Router>
-  )
+        </Router>
+    )
 }
 
 export default App
